@@ -41,3 +41,10 @@ Please respect copyright and use it responsibly.
 
 ## ▶️ Quick Launch
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/REPO/blob/main/NOTEBOOK_FILE.ipynb)
+
+---
+
+## 🗣️ Support Contact
+If you find any bugs, errors, etc., don't forget to report them here.
+farhanzet4@gmail.com
+And don't forget to include photo evidence and logs.
