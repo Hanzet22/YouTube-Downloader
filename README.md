@@ -1,6 +1,3 @@
-# YouTube-Downloader
-# 🎶 YouTube Audio Downloader (yt-dlp + FFmpeg)  This Colab notebook allows you to download YouTube audio in multiple formats (MP3, FLAC, AAC, etc.) with custom bitrate options. 
-
 # 🎶 YouTube Audio Downloader (yt-dlp + FFmpeg)
 
 A simple Google Colab notebook to download YouTube audio in various formats with optional bitrate customization.  
@@ -40,11 +37,31 @@ Please respect copyright and use it responsibly.
 ---
 
 ## ▶️ Quick Launch
+Click below to run directly in Colab:  
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/REPO/blob/main/NOTEBOOK_FILE.ipynb)
 
 ---
 
-## 🗣️ Support Contact
-If you find any bugs, errors, etc., don't forget to report them here.
-farhanzet4@gmail.com
-And don't forget to include photo evidence and logs.
+## 🗣️ Support & Bug Report
+If you encounter bugs or errors, please report them via email:  
+📩 **farhanzet4@gmail.com**  
+
+➡️ Make sure to include:  
+- Error message  
+- Logs or console output  
+- (Optional) Screenshot for clarity
+
+---
+
+## ⚠️ Important Notes
+- You **must provide your own `cookies.txt`** if the video requires login or has restrictions.  
+- The `cookies.txt` file will **never be uploaded or stored** anywhere outside your Colab session.  
+- **Never share your cookies publicly.**  
+
+---
+
+## 🔒 Security Reminder
+- ✅ The **original project is only this repository**.  
+- ❌ If you find imitations, **do not trust them**.  
+- 🚫 The creator will **never ask for your private data** (cookies, tokens, accounts).  
+- 📂 All cookies remain stored **only on your own runtime/data**.
