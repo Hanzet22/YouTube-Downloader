@@ -74,4 +74,4 @@ There are two versions of this downloader:
 
 🛠️ Full version → the one in this repo (advanced, multiple formats, bitrate options).
 
-🎯 Simple version → easier to use, fewer options. Check it out here https://github.com/Hanzet22/YouTube-Downloader-simple
+🎯 Simple version → easier to use, fewer options. .[Check it out here ].(https://github.com/Hanzet22/YouTube-Downloader-simple)
