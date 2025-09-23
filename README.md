@@ -38,7 +38,7 @@ Please respect copyright and use it responsibly.
 
 ## ▶️ Quick Launch
 Click below to run directly in Colab:  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Hanzet22/REPO/blob/main/NOTEBOOK_FILE.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://api.github.com/repos/Hanzet22/YouTube-Downloader/contents/?per_page=100&ref=main)
 
 ---
 
