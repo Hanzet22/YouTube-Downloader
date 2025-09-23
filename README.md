@@ -65,3 +65,13 @@ If you encounter bugs or errors, please report them via email:
 - ❌ If you find imitations, **do not trust them**.  
 - 🚫 The creator will **never ask for your private data** (cookies, tokens, accounts).  
 - 📂 All cookies remain stored **only on your own runtime/data**.
+
+---
+
+📂 Versions
+
+There are two versions of this downloader:
+
+🛠️ Full version → the one in this repo (advanced, multiple formats, bitrate options).
+
+🎯 Simple version → easier to use, fewer options. Check it out here https://github.com/Hanzet22/YouTube-Downloader-simple
